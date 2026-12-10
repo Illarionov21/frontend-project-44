@@ -2,10 +2,12 @@ install: # установить зависимости
 	composer install
 	npm install
 lint:
-	npx oxlint
+	npx oxlint && npx oxfmt --check
 lint-fix:
-	npx oxfmt
+	npx oxfmt && npx oxlint --fix
 brain-games:
 	node bin/brain-games.js
 publish:
 	npm publish --dry-run
+brain-even:
+	node bin/brain-even.js

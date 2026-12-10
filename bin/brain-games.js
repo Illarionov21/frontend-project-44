@@ -1,5 +1,9 @@
 #!/usr/bin/env node
 
-const hello = () => console.log('Hello');
+import { hello } from "../src/cli.js";
 
-hello()
+hello();
+
+import { brainEven } from "./brain-even.js";
+
+brainEven();
