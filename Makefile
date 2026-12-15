@@ -6,6 +6,8 @@ lint-fix:
 	npx oxfmt && npx oxlint --fix
 publish:
 	npm publish --dry-run
+brain-games:
+	node bin/brain-games.js
 brain-even:
 	node bin/brain-even.js
 brain-calc:
