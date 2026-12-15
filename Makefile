@@ -1,5 +1,4 @@
 install: # установить зависимости
-	composer install
 	npm install
 lint:
 	npx oxlint && npx oxfmt --check
