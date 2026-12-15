@@ -3,7 +3,3 @@
 import { hello } from "../src/cli.js";
 
 hello();
-
-import { brainEven } from "./brain-even.js";
-
-brainEven();
