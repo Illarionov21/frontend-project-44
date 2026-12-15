@@ -5,9 +5,9 @@ const playGame = (generateRound, writeName) => {
         const round = generateRound();
         const { question, correctAnswer } = round;
         console.log(`Question: ${question}`);
-        const answer = readlineSync.question('You answer: ');
+        const answer = readlineSync.question('Your answer: ');
         const isCorrect = String(answer).toLowerCase() === String(correctAnswer).toLowerCase();
-        isCorrect ? console.log("Correct!") : console.log(`'${answer}' is the wrong answer ;(. The correct answer was '${correctAnswer}'. \nLet's try again, ${writeName}`,);
+        isCorrect ? console.log("Correct!") : console.log(`'${answer}' is the wrong answer ;(. The correct answer was '${correctAnswer}'. \nLet's try again, ${writeName}!`);
         if (!isCorrect) {
             return;
         }
